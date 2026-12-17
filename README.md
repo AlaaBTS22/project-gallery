@@ -1,111 +1,124 @@
-# Alaa Batais · معرض المشاريع
+# Alaa M. Batais · Project Gallery
 
-مشاريع في الأمن السيبراني وتطوير الويب. اضغط على أي صورة لتكبيرها. يضم المعرض لقطات للواجهات ورسومًا توضيحية، وتبقى ملفات التنفيذ في مستودعات خاصة.
+**English** · [العربية](README.ar.md)
 
-[الأمن السيبراني](#security) · [الحجوزات والفعاليات](#events) · [الأبحاث والتجارب](#research) · [المبادرات الطلابية](#community)
+Cybersecurity and web development projects. Click any image to enlarge it. The gallery shows interface screenshots and illustrations. Source code for team and client projects stays in private repositories.
+
+[Security](#security) · [Bookings & events](#events) · [Research & experiments](#research) · [Student initiatives](#community)
 
 ## Security
 
-### Agent Behavior Guard
+### ABG: Agent Behavior Guard
+*Team project · IS CyberNext 2026 finalist (one of 14 projects in the final)*
 
-هل يملك وكيل الذكاء الاصطناعي إذنًا لتنفيذ ما يطلبه المستخدم؟ طوّرنا بوابة تتحقق من الصلاحيات قبل التنفيذ، وتوقف الطلبات التي تحتاج إلى موافقة.
+Does an AI agent have permission to do what a user asks? ABG is a security gateway that checks an agent's permissions before its requests run, and holds requests that need approval.
 
-ساهمت في تطوير البوابة، وكتبت اختبارات للتأكد من بقاء الطلب معلّقًا حتى صدور الموافقة. جهزت مع الفريق عرضًا باستخدام Docker وتأهلنا ضمن آخر 14 مشروعًا في هاكاثون IS CyberNext.
+**My role:**
+- Led the development and testing of the security gateway: request routing, agent registry, permission checks, and automated tests for the approval, suspension and agent-key flows.
+- Packaged the demo with Docker Compose.
 
 <details>
-<summary>عرض نموذج الواجهة</summary>
+<summary>View the interface mock-up</summary>
 
-![نموذج تصميم يوضح قرارات السماح وطلب الموافقة](agent-guard.png)
+![Design mock-up showing allow and approval-required decisions](agent-guard.png)
 
 </details>
 
 ### Trustera
-كيف تتأكد المؤسسة أن شركاءها يستلمون البيانات المصرّح بها فقط؟ تقارن المنصة بين البيانات المسموح بمشاركتها وما وصل للطرف الخارجي، وتعرض الفروقات بصريًا. تأهّل فريقنا لنهائي هاكاثون سيف 2026.
+*Lead developer, team of 4 · SAIF 2026 finalist, Cybersecurity & Defense Technologies track*
 
-![واجهة ترستيرا ببيانات تجريبية](trustera.jpg)
+How can an organization be sure its partners receive only the data they are allowed to? Trustera compares the fields a data-sharing policy allows with what a partner's API actually returns, records evidence of each violation and shows the differences visually.
 
-### Smart Camera Security · مشروع التخرج بجامعة الملك سعود
+**My role:** led development of the platform and website, the policy-vs-response scanner, and the evaluation and test suites.
 
-طوّرنا نظام كاميرا ذكية باستخدام Raspberry Pi، مع لوحة تحكم تعرض البث المباشر والتنبيهات الأمنية وتتيح إدارة التشفير والمصادقة متعددة العوامل.
+![Trustera interface with sample data](trustera.jpg)
 
-**دوري في الفريق**  
-قارنت حركة الشبكة باستخدام Wireshark قبل تفعيل HTTPS وبعده، واختبرت مدى حماية بيانات الدخول من اعتراض الاتصال. كتبت أقسام البنية الأمنية وواجهات النظام والحل المقترح، وشاركت في تنفيذ إجراءات الحماية.
+### Smart Camera Security · Graduation project, King Saud University
+*Team of 6*
 
-**نتيجة الاختبار**  
-ظهرت بيانات الدخول بنص مقروء في حركة HTTP داخل المختبر. بعد تفعيل HTTPS، لم تعد هذه البيانات مقروءة في الحزم التي التقطناها.
+We built a smart camera system on a Raspberry Pi, with a dashboard that shows the live stream and security alerts and manages encryption and multi-factor authentication.
 
-[استعراض مستودع الفريق على GitHub](https://github.com/KSU-Smart-Camera-Security/Protecting-Smart-Cameras-from-Cyberattack)
+**My role:**
+- Proposed the project's solution and workflow.
+- Wrote the security architecture, system interfaces and proposed-solution chapters.
+- Ran the man-in-the-middle and sniffing tests, using Wireshark to compare network traffic before and after HTTPS was enabled.
 
-![رسم توضيحي لمفهوم حماية الكاميرات](camera.png)
+Service discovery, RTSP and brute-force testing, VLAN isolation and the monitoring dashboard were team work.
 
-### Awareness Analytics · تحليلات التوعية
-لوحة عربية تساعد المنظّمين على مقارنة تفاعل المجموعات مع أنشطة التوعية الأمنية باستخدام مؤشرات ورسوم بيانية.
+**Test result:** login credentials appeared in plain text in HTTP traffic inside the lab. After HTTPS was enabled, they were no longer readable in the packets we captured.
+
+[View the team repository on GitHub](https://github.com/KSU-Smart-Camera-Security/Protecting-Smart-Cameras-from-Cyberattack)
+
+![Illustration of the camera protection concept](camera.png)
+
+### Security Awareness Analytics
+An Arabic analytics dashboard I built for a security awareness initiative. It includes group filters, reach metrics, a group ranking and CSV reports, so organizers can compare how groups engaged with awareness activities. The demo uses synthetic data.
 
 ### Incident Investigation
+**Digital forensics · CYB 445**
+I correlated evidence extracted from disk images with network traffic and system logs, then compiled the findings in a report that shows how the events connect. Tools: Autopsy and Wireshark.
 
-**تحقيق رقمي · CYB445**  
-قارنت الأدلة المستخرجة من صور الأقراص بحركة الشبكة وسجلات الأنظمة، ثم جمعت النتائج في تقرير يوضح الصلة بين الأحداث. استخدمت Autopsy وWireshark في التحليل.
-
-![رسم توضيحي لفحص القرص وربط الأدلة زمنيًا](investigation.png)
+![Illustration of disk examination and timeline correlation](investigation.png)
 
 ### Security Assessment
+**Security assessment · University lab**
+I reviewed the exposed services in an isolated training environment and documented the findings in the lab report.
 
-**تقييم أمني · مختبر جامعي**  
-راجعت الخدمات المتاحة في بيئة تدريبية معزولة، ووثّقت ما ظهر في التقييم ضمن تقرير المختبر.
-
-![رسم توضيحي لمراجعة الخدمات وتوثيق النتائج](assessment.png)
+![Illustration of service review and documented findings](assessment.png)
 
 ## Events
 
 ### Padel Mutanffas · بادل متنفس
-نظام لحجز ملاعب مباريات البادل يضم جدول المباريات وتأكيدات الحجز، مبني باستخدام TypeScript وPostgreSQL وNext.js.
+A court reservation system for padel matches, with a match schedule and booking confirmations. Built with TypeScript, PostgreSQL and Next.js.
 
-### Closing Ceremony · الحفل الختامي لبرنامج الشراكة الطلابية
-منصة واحدة بواجهات مستقلة للحضور والمنظمين وشاشة المسرح، مبنية باستخدام Next.js وReact وSupabase.
+### Closing Ceremony · Student Partnership Program
+One platform with separate views for attendees, organizers and the stage screen. Built with Next.js, React and Supabase.
 
-![رسم توضيحي لواجهات الحفل](ceremony.png)
+![Illustration of the ceremony interfaces](ceremony.png)
 
-### Hospital Appointment System · إدارة سجلات المرضى
-نموذج تدريبي مبني باستخدام ASP.NET Core MVC وEntity Framework Core. يتيح إضافة سجل مريض ومراجعة تفاصيله وتحديثه وحذفه.
+### Hospital Appointment System · Patient records
+*Training project · King Fahad Medical City (KFMC) co-op training*
 
-![رسم توضيحي لدورة إدارة السجل](hospital.png)
+A training application built with ASP.NET Core MVC and Entity Framework Core. It lets the user add a patient record, review its details, update it and delete it. This is a training project, not a hospital production system.
+
+![Illustration of the record management cycle](hospital.png)
 
 ## Research
 
 ### AI and Cybersecurity
+**AI and threat detection · University research**
+I studied how AI techniques help analyze security events and highlight the patterns that deserve an analyst's attention.
 
-**الذكاء الاصطناعي وكشف التهديدات · بحث جامعي**  
-درست كيف تساعد تقنيات الذكاء الاصطناعي في تحليل الأحداث الأمنية وتمييز الأنماط التي تستحق مراجعة المحلل.
-
-![رسم توضيحي لتحليل الأنماط باستخدام الذكاء الاصطناعي](ai-security.png)
+![Illustration of pattern analysis with AI](ai-security.png)
 
 ### Marathon Ranking
+**Race results ranking · Java**
+I used object-oriented programming to organize runner records, calculate results and output a ranked list of participants.
 
-**ترتيب نتائج الماراثون · Java**  
-استخدمت البرمجة كائنية التوجه لتنظيم سجلات المتسابقين وحساب النتائج وإخراج قائمة مرتبة للمشاركين.
-
-![رسم توضيحي لترتيب نتائج السباق](marathon.png)
+![Illustration of race result ranking](marathon.png)
 
 ### Automatic Parking Gate
+**Parking gate · Arduino simulation**
+I connected virtual sensors to a servo motor to simulate a gate that opens when a vehicle is detected and closes after it passes.
 
-**بوابة مواقف آلية · محاكاة Arduino**  
-ربطت مستشعرات افتراضية بمحرك سيرفو لمحاكاة فتح بوابة المواقف عند اكتشاف مركبة وإغلاقها بعد مرورها.
-
-![رسم توضيحي لبوابة تتفاعل مع حركة المركبات](parking.png)
+![Illustration of a gate reacting to vehicles](parking.png)
 
 ## Community
 
-مواقع صغيرة صمّمتها لدعم المبادرات الطلابية. اضغط على الصورة لعرضها بالحجم الكامل.
+Small websites I designed to support student initiatives. Click an image to view it full size.
 
-### Announcement Booking · حجز الإعلانات
-صفحة حجز لاختيار موعد نشر الإعلان، مع مسار للحجز والإلغاء.
+### Announcement Booking
+A booking page for choosing an announcement publishing date, with booking and cancellation flows.
 
 ### Shafrah Registration · نظام تسجيل شفرة
-نموذج تسجيل يعرض الأسئلة المناسبة لكل متقدّم بناءً على إجاباته السابقة.
+A registration form that shows each applicant the questions that fit their earlier answers.
 
 ### Tiqanah Vibes · مجلس تِقانة
-صفحة تسجيل حضور من الجوال تجمع بيانات الحضور الأساسية في خطوة واحدة.
+A mobile attendance page that collects basic attendance details in one step.
 
 ### Tiqanah Q&A · صندوق تِقانة
-صندوق لاستقبال أسئلة الجمهور يتيح للمشارك اختيار إظهار اسمه أو إخفائه.
+A box for audience questions that lets each participant choose to show or hide their name.
 
+---
+
+[Portfolio](https://alaa-batais.sooomabatais.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/alaa-batais/)
