@@ -52,7 +52,7 @@ Service discovery, RTSP and brute-force testing, VLAN isolation and the monitori
 ![Illustration of the camera protection concept](camera.png)
 
 ### Security Awareness Analytics
-An Arabic analytics dashboard I built for a security awareness initiative. It includes group filters, reach metrics, a group ranking and CSV reports, so organizers can compare how groups engaged with awareness activities. The demo uses synthetic data.
+An Arabic analytics dashboard I built to compare how groups engage with security awareness activities. It includes group filters, reach metrics, a group ranking and CSV reports.
 
 ### Incident Investigation
 **Digital forensics · CYB 445**
@@ -105,19 +105,19 @@ I connected virtual sensors to a servo motor to simulate a gate that opens when 
 
 ## Community
 
-Small websites I designed to support student initiatives. Click an image to view it full size.
+Small websites I designed to support student initiatives.
 
 ### Announcement Booking
 A booking page for choosing an announcement publishing date, with booking and cancellation flows.
 
 ### Shafrah Registration · نظام تسجيل شفرة
-A registration form that shows each applicant the questions that fit their earlier answers.
+A registration form that shows each applicant the questions that fit their earlier answers, with input validation and duplicate checks.
 
 ### Tiqanah Vibes · مجلس تِقانة
-A mobile attendance page that collects basic attendance details in one step.
+A mobile registration page designed to make event check-in quicker and simpler.
 
 ### Tiqanah Q&A · صندوق تِقانة
-A box for audience questions that lets each participant choose to show or hide their name.
+A box for audience questions that lets each participant choose to show or hide their name, with input validation and a character counter.
 
 ---
 
