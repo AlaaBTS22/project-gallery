@@ -14,8 +14,8 @@ Cybersecurity and web development projects. Click any image to enlarge it. The g
 Does an AI agent have permission to do what a user asks? ABG is a security gateway that checks an agent's permissions before its requests run, and holds requests that need approval.
 
 **My role:**
-- Led the development and testing of the security gateway: request routing, agent registry, permission checks, and automated tests for the approval, suspension and agent-key flows.
-- Packaged the demo with Docker Compose.
+- Contributed to the security gateway, which covers request routing, an agent registry and permission checks.
+- Set up and ran the system with Docker Compose for the final demo.
 
 <details>
 <summary>View the interface mock-up</summary>
@@ -121,4 +121,4 @@ A box for audience questions that lets each participant choose to show or hide t
 
 ---
 
-[Portfolio](https://alaa-batais.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/alaa-batais/)
+[Portfolio](https://alaabts22.github.io/the-intruder/en/) · [LinkedIn](https://www.linkedin.com/in/alaa-batais/)
